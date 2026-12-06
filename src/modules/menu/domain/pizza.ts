@@ -9,8 +9,4 @@ export interface Pizza {
   readonly note: string;
 }
 
-export type PizzaId =
-  | 'dorada-suprema'
-  | 'trufa-4-quesos'
-  | 'rustica-huerta'
-  | 'diavola-ahumada';
+export type PizzaId = 'peperoni' | 'albahaca' | 'champinones-con-pollo' | 'hawaiana';

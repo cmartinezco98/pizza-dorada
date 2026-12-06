@@ -9,7 +9,7 @@ export const site = {
     'Pizza artesanal de masa madre fermentada 48 horas, horneada a 450 °C en piedra volcánica y entregada caliente en Mosquera, Funza y Madrid.',
   locale: 'es-CO',
   /** Número en formato internacional sin espacios (Colombia: 57 + 10 dígitos). */
-  whatsappNumber: '573144353273' as string | null,
+  whatsappNumber: '573232664946' as string | null,
   /** TODO: agregar la URL de la carta digital cuando exista. */
   menuUrl: null as string | null,
   address: 'Calle Los Canteros #420',

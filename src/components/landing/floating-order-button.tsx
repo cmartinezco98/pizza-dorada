@@ -73,6 +73,7 @@ export function FloatingOrderButton({ orderHref, menuHref, menuLabel }: Floating
 
           <a
             href={menuHref}
+            onClick={() => setOpen(false)}
             className="flex items-center gap-sm rounded-control p-sm transition-colors duration-150 hover:bg-surface-container"
           >
             <span className="grid size-9 shrink-0 place-items-center rounded-full bg-primary-container text-on-primary">
