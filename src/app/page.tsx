@@ -1,12 +1,14 @@
 import { SiteHeader } from '@/components/landing/site-header';
 import { SiteFooter } from '@/components/landing/site-footer';
 import { FloatingOrderButton } from '@/components/landing/floating-order-button';
+import { InaugurationOfferModal } from '@/components/landing/inauguration-offer-modal';
 import { AutoVideo } from '@/components/landing/auto-video';
 import { Reveal } from '@/components/landing/reveal';
 import { getSpecialties } from '@/modules/menu/application/get-menu';
 import { SpecialtyCard } from '@/modules/menu/presentation/components/specialty-card';
 import { CoverageZones } from '@/modules/coverage/presentation/components/coverage-zones';
 import { site, whatsappLink } from '@/shared/config/site';
+import { inaugurationOffer } from '@/shared/config/promo';
 import { heroVideoSrc, ritualVideoSrcs } from '@/shared/config/media';
 
 const ritualSteps = [
@@ -57,6 +59,8 @@ const howItWorksBase = [
 export default function HomePage() {
   const specialties = getSpecialties();
   const orderHref = whatsappLink('Hola, quiero pedir una pizza a domicilio') ?? '#especialidades';
+  const offerHref =
+    whatsappLink(inaugurationOffer.whatsappMessage) ?? '#especialidades';
   const menuHref = site.menuUrl;
   const secondaryHref = menuHref ?? '#especialidades';
   const secondaryLabel = menuHref ? 'Ver carta completa' : 'Ver especialidades';
@@ -356,6 +360,8 @@ export default function HomePage() {
         menuHref={secondaryHref}
         menuLabel={menuHref ? 'Ver menú' : 'Ver especialidades'}
       />
+
+      <InaugurationOfferModal offer={inaugurationOffer} orderHref={offerHref} />
 
       <script
         type="application/ld+json"
